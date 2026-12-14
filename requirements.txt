@@ -1,0 +1,13 @@
+# 분석 환경 (macOS, Python 3.15에서 실행 확인). 버전은 실행 당시 설치된 버전입니다.
+pandas==3.1.1
+numpy==2.5.4
+scipy==1.18.1
+statsmodels==0.15.0
+scikit-learn==1.9.1
+matplotlib==3.11.2
+openpyxl==3.1.5
+konlpy==0.6.0
+JPype1==1.8.0
+wordcloud==1.9.6
+nbconvert==7.17.0
+ipykernel==7.4.0
